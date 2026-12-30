@@ -1,0 +1,1311 @@
+{
+  "meta": {
+    "lastUpdated": "2026-09-28",
+    "note": "Sample starter data. Tourism projects and event dates change often. Always verify on official sources (visitsaudi.com, experiencealula.com, redseaglobal.com, amaala.com) before presenting.",
+    "sources": [
+      "https://www.visitsaudi.com",
+      "https://www.experiencealula.com",
+      "https://www.redseaglobal.com"
+    ]
+  },
+  "destinations": [
+    {
+      "id": "alula",
+      "name": "AlUla",
+      "nameAr": "العلا",
+      "region": "Madinah Region",
+      "categories": [
+        "Culture",
+        "Nature",
+        "Adventure",
+        "Luxury",
+        "Art",
+        "Photography",
+        "Camping",
+        "Wellness"
+      ],
+      "experienceType": "Heritage & Adventure",
+      "image": "images/alula.jpg",
+      "description": "A living museum of sandstone canyons, ancient Nabataean tombs and world-class art in the desert.",
+      "climate": "desert",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "budget": [
+        "medium",
+        "luxury"
+      ],
+      "mapTags": "History • Culture • Adventure",
+      "coords": {
+        "lat": 26.61,
+        "lng": 37.92
+      },
+      "experiences": [
+        {
+          "name": "AlUla Old Town",
+          "category": "Culture",
+          "image": "images/alula-oldtown.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "AlUla Oasis walk",
+          "category": "Nature",
+          "image": "images/alula-oasis.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Saudi dinner experience",
+          "category": "Food",
+          "image": "images/food.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Hegra guided tour",
+          "category": "Culture",
+          "image": "images/hegra.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Elephant Rock at sunset",
+          "category": "Photography",
+          "image": "images/elephant-rock.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Desert stargazing",
+          "category": "Adventure",
+          "image": "images/stargazing.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Sharaan Nature Reserve",
+          "category": "Nature",
+          "image": "images/sharaan.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Maraya mirrored hall",
+          "category": "Art",
+          "image": "images/maraya.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Harrat Viewpoint sunset",
+          "category": "Photography",
+          "image": "images/harrat.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "AlJadidah Arts District",
+          "category": "Art",
+          "image": "images/aljadidah.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Canyon zipline & hiking",
+          "category": "Adventure",
+          "image": "images/alula-dune.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Desert camp night",
+          "category": "Camping",
+          "image": "images/camping.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "redsea",
+      "name": "The Red Sea",
+      "nameAr": "البحر الأحمر",
+      "region": "Tabuk Region",
+      "categories": [
+        "Beach",
+        "Luxury",
+        "Wellness",
+        "Adventure",
+        "Nature",
+        "Photography"
+      ],
+      "experienceType": "Island Luxury",
+      "image": "images/redsea.jpg",
+      "description": "Untouched islands, coral reefs and design-led resorts where luxury meets nature.",
+      "climate": "warm",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "budget": [
+        "luxury"
+      ],
+      "mapTags": "Luxury • Marine • Islands",
+      "coords": {
+        "lat": 25.4,
+        "lng": 36.9
+      },
+      "experiences": [
+        {
+          "name": "Island arrival by seaplane or boat",
+          "category": "Luxury",
+          "image": "images/redsea.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Coral reef snorkeling",
+          "category": "Beach",
+          "image": "images/snorkeling.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Beachfront dinner",
+          "category": "Food",
+          "image": "images/resort.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Guided dive",
+          "category": "Adventure",
+          "image": "images/diving.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Private yacht cruise",
+          "category": "Luxury",
+          "image": "images/yacht.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Spa & wellness ritual",
+          "category": "Wellness",
+          "image": "images/wellness.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Round of golf at Shura Links",
+          "category": "Luxury",
+          "image": "images/golf.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Desert Rock landscapes",
+          "category": "Photography",
+          "image": "images/desert-rock.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Sunset on the beach",
+          "category": "Beach",
+          "image": "images/farasan-sunset.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "amaala",
+      "name": "AMAALA",
+      "nameAr": "أمالا",
+      "region": "Tabuk Region",
+      "categories": [
+        "Luxury",
+        "Wellness",
+        "Beach",
+        "Art",
+        "Nature"
+      ],
+      "experienceType": "Wellness & Luxury",
+      "image": "images/amaala.jpg",
+      "description": "An ultra-luxury coastal destination centred on wellness, marine life, art and calm.",
+      "climate": "warm",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "budget": [
+        "luxury"
+      ],
+      "mapTags": "Wellness • Luxury • Sea",
+      "coords": {
+        "lat": 26.6,
+        "lng": 36.3
+      },
+      "status": "Opening in phases — check official updates",
+      "experiences": [
+        {
+          "name": "Triple Bay sunrise yoga",
+          "category": "Wellness",
+          "image": "images/nujuma.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Marine life discovery",
+          "category": "Nature",
+          "image": "images/diving.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Chef's tasting dinner",
+          "category": "Food",
+          "image": "images/dates.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Yacht day on the coast",
+          "category": "Luxury",
+          "image": "images/yacht.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Art & culture studio",
+          "category": "Art",
+          "image": "images/amaala-art.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Spa & thermal ritual",
+          "category": "Wellness",
+          "image": "images/amaala.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "riyadh",
+      "name": "Riyadh",
+      "nameAr": "الرياض",
+      "region": "Riyadh Region",
+      "categories": [
+        "Culture",
+        "Food",
+        "Luxury",
+        "Art",
+        "Adventure"
+      ],
+      "experienceType": "City & Entertainment",
+      "image": "images/riyadh.jpg",
+      "description": "The capital: historic Diriyah, bold architecture, world-class dining and big-season entertainment.",
+      "climate": "desert",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "budget": [
+        "budget",
+        "medium",
+        "luxury"
+      ],
+      "mapTags": "Entertainment • Culture • Dining",
+      "coords": {
+        "lat": 24.71,
+        "lng": 46.72
+      },
+      "experiences": [
+        {
+          "name": "At-Turaif, Diriyah",
+          "category": "Culture",
+          "image": "images/diriyah.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "National Museum",
+          "category": "Culture",
+          "image": "images/riyadh.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Bujairi Terrace dinner",
+          "category": "Food",
+          "image": "images/riyadh-night.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Edge of the World hike",
+          "category": "Adventure",
+          "image": "images/edge-world.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Traditional souq visit",
+          "category": "Culture",
+          "image": "images/souq.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Seasonal entertainment zones",
+          "category": "Art",
+          "image": "images/events.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "jeddah",
+      "name": "Jeddah",
+      "nameAr": "جدة",
+      "region": "Makkah Region",
+      "categories": [
+        "Culture",
+        "Beach",
+        "Food",
+        "Art",
+        "Photography"
+      ],
+      "experienceType": "Sea & Heritage",
+      "image": "images/jeddah.jpg",
+      "description": "Gateway to the Red Sea with coral-stone houses in Al-Balad and a famous seafood scene.",
+      "climate": "warm",
+      "bestMonths": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "budget": [
+        "budget",
+        "medium",
+        "luxury"
+      ],
+      "mapTags": "Sea • Culture • Food",
+      "coords": {
+        "lat": 21.54,
+        "lng": 39.17
+      },
+      "experiences": [
+        {
+          "name": "Historic Al-Balad walk",
+          "category": "Culture",
+          "image": "images/albalad.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Corniche & open-air art",
+          "category": "Art",
+          "image": "images/jeddah-night.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Seafood dinner by the sea",
+          "category": "Food",
+          "image": "images/food.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Red Sea snorkeling trip",
+          "category": "Beach",
+          "image": "images/snorkeling.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "King Fahd's Fountain view",
+          "category": "Photography",
+          "image": "images/jeddah.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Local market tasting tour",
+          "category": "Food",
+          "image": "images/albalad.jpg",
+          "time": "afternoon"
+        }
+      ]
+    },
+    {
+      "id": "aseer",
+      "name": "Aseer",
+      "nameAr": "عسير",
+      "region": "Aseer Region",
+      "categories": [
+        "Nature",
+        "Culture",
+        "Adventure",
+        "Photography",
+        "Camping",
+        "Wellness"
+      ],
+      "experienceType": "Mountains & Cool Air",
+      "image": "images/aseer.jpg",
+      "description": "Green mountains, misty mornings and colourful Rijal Almaa villages — cool even in summer.",
+      "climate": "cool",
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "budget": [
+        "budget",
+        "medium"
+      ],
+      "mapTags": "Mountains • Nature • Cool Weather",
+      "coords": {
+        "lat": 18.22,
+        "lng": 42.5
+      },
+      "experiences": [
+        {
+          "name": "Rijal Almaa heritage village",
+          "category": "Culture",
+          "image": "images/rijal-almaa.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Cable car at Al-Soudah",
+          "category": "Nature",
+          "image": "images/aseer-peaks.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Mountain-view dinner",
+          "category": "Food",
+          "image": "images/food.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Morning mist hike",
+          "category": "Adventure",
+          "image": "images/mountains.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Abha art street",
+          "category": "Art",
+          "image": "images/aseer-summer.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Mountain camping",
+          "category": "Camping",
+          "image": "images/camping.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "tabuk",
+      "name": "Tabuk",
+      "nameAr": "تبوك",
+      "region": "Tabuk Region",
+      "categories": [
+        "Nature",
+        "Adventure",
+        "Camping",
+        "Beach",
+        "Photography"
+      ],
+      "experienceType": "Desert, Mountains & Coast",
+      "image": "images/tabuk.jpg",
+      "description": "Dramatic Hisma desert rock formations, wadis and quiet coastline in the far north-west.",
+      "climate": "mild",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "budget": [
+        "budget",
+        "medium"
+      ],
+      "mapTags": "Nature • Mountains • Coast",
+      "coords": {
+        "lat": 28.38,
+        "lng": 36.57
+      },
+      "experiences": [
+        {
+          "name": "Hisma desert 4x4 drive",
+          "category": "Adventure",
+          "image": "images/tabuk.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Wadi Al-Disah canyon",
+          "category": "Nature",
+          "image": "images/wadi-disah.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Desert camp dinner",
+          "category": "Camping",
+          "image": "images/camping.jpg",
+          "time": "evening"
+        },
+        {
+          "name": "Coastal drive & swim",
+          "category": "Beach",
+          "image": "images/tiran.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Rock formation photography",
+          "category": "Photography",
+          "image": "images/desert.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Stargazing in the dunes",
+          "category": "Nature",
+          "image": "images/stargazing.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "neom",
+      "name": "NEOM",
+      "nameAr": "نيوم",
+      "region": "Tabuk Region",
+      "categories": [
+        "Adventure",
+        "Nature",
+        "Beach",
+        "Photography"
+      ],
+      "experienceType": "Future Destination",
+      "image": "images/neom.jpg",
+      "description": "A future-focused region on the Gulf of Aqaba with mountains meeting clear waters.",
+      "climate": "mild",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "budget": [
+        "medium",
+        "luxury"
+      ],
+      "mapTags": "Future • Coast • Mountains",
+      "coords": {
+        "lat": 28.0,
+        "lng": 35.2
+      },
+      "status": "In development — check official updates",
+      "experiences": [
+        {
+          "name": "Gulf of Aqaba coastal drive",
+          "category": "Nature",
+          "image": "images/neom.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Clear-water snorkeling",
+          "category": "Beach",
+          "image": "images/snorkeling.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Mountain sunset photography",
+          "category": "Photography",
+          "image": "images/tabuk.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "qiddiya",
+      "name": "Qiddiya",
+      "nameAr": "القدية",
+      "region": "Riyadh Region",
+      "categories": [
+        "Adventure",
+        "Luxury"
+      ],
+      "experienceType": "Entertainment & Sports",
+      "image": "images/qiddiya.jpg",
+      "description": "A giga-project for entertainment, sports and theme parks on the edge of Riyadh.",
+      "climate": "desert",
+      "bestMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "budget": [
+        "medium",
+        "luxury"
+      ],
+      "mapTags": "Theme Parks • Sports • Fun",
+      "coords": {
+        "lat": 24.3,
+        "lng": 46.0
+      },
+      "status": "Opening in phases — check official updates",
+      "experiences": [
+        {
+          "name": "Theme park day",
+          "category": "Adventure",
+          "image": "images/qiddiya.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Motorsport & thrill rides",
+          "category": "Adventure",
+          "image": "images/events.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Dinner back in Riyadh",
+          "category": "Food",
+          "image": "images/riyadh-night.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "albaha",
+      "name": "Al Baha",
+      "nameAr": "الباحة",
+      "region": "Al Baha Region",
+      "categories": [
+        "Nature",
+        "Culture",
+        "Photography",
+        "Camping"
+      ],
+      "experienceType": "Forests & Villages",
+      "image": "images/albaha.jpg",
+      "description": "Juniper forests, stone villages like Dhee Ain and cool mountain air.",
+      "climate": "cool",
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "budget": [
+        "budget",
+        "medium"
+      ],
+      "mapTags": "Forests • Villages • Cool Air",
+      "coords": {
+        "lat": 20.01,
+        "lng": 41.47
+      },
+      "experiences": [
+        {
+          "name": "Dhee Ain marble village",
+          "category": "Culture",
+          "image": "images/albaha.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Raghadan forest walk",
+          "category": "Nature",
+          "image": "images/mountains.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Honey & local food tasting",
+          "category": "Food",
+          "image": "images/dates.jpg",
+          "time": "evening"
+        }
+      ]
+    },
+    {
+      "id": "taif",
+      "name": "Taif",
+      "nameAr": "الطائف",
+      "region": "Makkah Region",
+      "categories": [
+        "Nature",
+        "Culture",
+        "Food",
+        "Wellness"
+      ],
+      "experienceType": "Roses & Mountains",
+      "image": "images/taif.jpg",
+      "description": "The city of roses: rose farms, fruit orchards and a famous mountain road.",
+      "climate": "cool",
+      "bestMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "budget": [
+        "budget",
+        "medium"
+      ],
+      "mapTags": "Roses • Mountains • Mild",
+      "coords": {
+        "lat": 21.27,
+        "lng": 40.41
+      },
+      "experiences": [
+        {
+          "name": "Rose farm & distillery",
+          "category": "Nature",
+          "image": "images/taif.jpg",
+          "time": "morning"
+        },
+        {
+          "name": "Al-Hada mountain road",
+          "category": "Photography",
+          "image": "images/hada.jpg",
+          "time": "afternoon"
+        },
+        {
+          "name": "Souq Okaz & local dinner",
+          "category": "Culture",
+          "image": "images/souq.jpg",
+          "time": "evening"
+        }
+      ]
+    }
+  ],
+  "alula": {
+    "categories": [
+      "History & Heritage",
+      "Arts & Culture",
+      "Nature",
+      "Adventure",
+      "Wellness",
+      "Food"
+    ],
+    "places": [
+      {
+        "name": "Hegra",
+        "category": "History & Heritage",
+        "image": "images/hegra.jpg",
+        "description": "Saudi Arabia's first UNESCO World Heritage Site, with 100+ monumental Nabataean tombs."
+      },
+      {
+        "name": "Maraya",
+        "category": "Arts & Culture",
+        "image": "images/maraya.jpg",
+        "description": "A mirrored concert hall that reflects the canyon around it."
+      },
+      {
+        "name": "Elephant Rock",
+        "category": "Nature",
+        "image": "images/elephant-rock.jpg",
+        "description": "A giant sandstone formation — best at sunset with a lounge in the sand."
+      },
+      {
+        "name": "AlUla Old Town",
+        "category": "History & Heritage",
+        "image": "images/alula-oldtown.jpg",
+        "description": "Mudbrick lanes, cafés and craft shops in a restored historic town."
+      },
+      {
+        "name": "AlUla Oasis",
+        "category": "Nature",
+        "image": "images/alula-oasis.jpg",
+        "description": "Palm groves and farm trails running through the heart of the valley."
+      },
+      {
+        "name": "Sharaan Nature Reserve",
+        "category": "Adventure",
+        "image": "images/sharaan.jpg",
+        "description": "Protected canyons and wildlife, with hiking and guided safaris."
+      },
+      {
+        "name": "Harrat Viewpoint",
+        "category": "Nature",
+        "image": "images/harrat.jpg",
+        "description": "A volcanic plateau overlook with sweeping views over AlUla."
+      },
+      {
+        "name": "AlJadidah Arts District",
+        "category": "Arts & Culture",
+        "image": "images/aljadidah.jpg",
+        "description": "Galleries, murals, studios and creative spaces."
+      },
+      {
+        "name": "Wellness retreats",
+        "category": "Wellness",
+        "image": "images/wellness.jpg",
+        "description": "Desert spas, yoga at sunrise and slow-living resorts."
+      },
+      {
+        "name": "Farm-to-table dining",
+        "category": "Food",
+        "image": "images/dates.jpg",
+        "description": "Local dates, citrus and Saudi dishes served in the oasis."
+      }
+    ]
+  },
+  "redSea": {
+    "places": [
+      {
+        "name": "Shura Island",
+        "image": "images/shura.jpg",
+        "description": "The destination's hub island with resorts and a golf course."
+      },
+      {
+        "name": "Sheybarah Island",
+        "image": "images/sheybarah.jpg",
+        "description": "Remote island home to the Shebara resort's orb-shaped villas."
+      },
+      {
+        "name": "Ummahat Islands",
+        "image": "images/ummahat.jpg",
+        "description": "Twin islands with high-end resorts and overwater villas."
+      },
+      {
+        "name": "Desert Rock",
+        "image": "images/desert-rock.jpg",
+        "description": "A resort carved into granite mountains inland."
+      },
+      {
+        "name": "St. Regis Red Sea",
+        "image": "images/resort.jpg",
+        "description": "Luxury villas on Ummahat Al Shaykh island."
+      },
+      {
+        "name": "Nujuma",
+        "image": "images/nujuma.jpg",
+        "description": "A Ritz-Carlton Reserve set across quiet islands."
+      },
+      {
+        "name": "Shura Links",
+        "image": "images/golf.jpg",
+        "description": "A coastal championship golf course on Shura Island."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Diving",
+        "icon": "🤿",
+        "image": "images/diving.jpg"
+      },
+      {
+        "name": "Snorkeling",
+        "icon": "🐠",
+        "image": "images/snorkeling.jpg"
+      },
+      {
+        "name": "Yachting",
+        "icon": "🛥️",
+        "image": "images/yacht.jpg"
+      },
+      {
+        "name": "Island Experiences",
+        "icon": "🏝️",
+        "image": "images/island.jpg"
+      },
+      {
+        "name": "Wellness",
+        "icon": "🧘",
+        "image": "images/wellness.jpg"
+      },
+      {
+        "name": "Adventure",
+        "icon": "🪂",
+        "image": "images/sheybarah.jpg"
+      },
+      {
+        "name": "Golf",
+        "icon": "⛳",
+        "image": "images/golf.jpg"
+      },
+      {
+        "name": "Beach Experiences",
+        "icon": "🏖️",
+        "image": "images/farasan-sunset.jpg"
+      }
+    ]
+  },
+  "amaala": {
+    "pillars": [
+      {
+        "name": "Luxury",
+        "icon": "✨"
+      },
+      {
+        "name": "Wellness",
+        "icon": "🧘"
+      },
+      {
+        "name": "Marine Experiences",
+        "icon": "🐬"
+      },
+      {
+        "name": "Yachting",
+        "icon": "🛥️"
+      },
+      {
+        "name": "Art & Culture",
+        "icon": "🎨"
+      },
+      {
+        "name": "Nature",
+        "icon": "🌿"
+      }
+    ],
+    "highlight": {
+      "name": "Triple Bay",
+      "image": "images/amaala.jpg",
+      "description": "One of AMAALA's main areas: three bays of calm water framed by mountains, planned around wellness resorts and marine life."
+    }
+  },
+  "events": [
+    {
+      "name": "Riyadh Season",
+      "location": "Riyadh",
+      "region": "Riyadh",
+      "month": 10,
+      "dateText": "Oct 2026 – Mar 2027 (TBC)",
+      "category": "Entertainment",
+      "image": "images/events.jpg"
+    },
+    {
+      "name": "MDLBEAST Soundstorm",
+      "location": "Riyadh",
+      "region": "Riyadh",
+      "month": 12,
+      "dateText": "Dec 2026 (TBC)",
+      "category": "Music",
+      "image": "images/concert.jpg"
+    },
+    {
+      "name": "Red Sea International Film Festival",
+      "location": "Jeddah",
+      "region": "Jeddah",
+      "month": 12,
+      "dateText": "Dec 2026 (TBC)",
+      "category": "Arts",
+      "image": "images/film.jpg"
+    },
+    {
+      "name": "Winter at Tantora",
+      "location": "AlUla",
+      "region": "AlUla",
+      "month": 12,
+      "dateText": "Dec 2026 – Jan 2027 (TBC)",
+      "category": "Culture",
+      "image": "images/tantora.jpg"
+    },
+    {
+      "name": "AlUla Camel Cup",
+      "location": "AlUla",
+      "region": "AlUla",
+      "month": 1,
+      "dateText": "Jan 2027 (TBC)",
+      "category": "Sports",
+      "image": "images/camel.jpg"
+    },
+    {
+      "name": "AlUla Arts Festival",
+      "location": "AlUla",
+      "region": "AlUla",
+      "month": 2,
+      "dateText": "Feb 2027 (TBC)",
+      "category": "Arts",
+      "image": "images/aljadidah.jpg"
+    },
+    {
+      "name": "Founding Day",
+      "location": "Nationwide",
+      "region": "Other",
+      "month": 2,
+      "dateText": "22 Feb 2027",
+      "category": "Culture",
+      "image": "images/founding.jpg"
+    },
+    {
+      "name": "Diriyah E-Prix",
+      "location": "Diriyah, Riyadh",
+      "region": "Riyadh",
+      "month": 2,
+      "dateText": "Early 2027 (TBC)",
+      "category": "Sports",
+      "image": "images/riyadh-night.jpg"
+    },
+    {
+      "name": "Saudi Arabian Grand Prix",
+      "location": "Jeddah Corniche Circuit",
+      "region": "Jeddah",
+      "month": 4,
+      "dateText": "Spring 2027 (TBC)",
+      "category": "Sports",
+      "image": "images/jeddah-night.jpg"
+    },
+    {
+      "name": "Taif Rose Festival",
+      "location": "Taif",
+      "region": "Other",
+      "month": 4,
+      "dateText": "Apr 2027 (TBC)",
+      "category": "Nature",
+      "image": "images/taif-rose.jpg"
+    },
+    {
+      "name": "Tabuk spring flowers season",
+      "location": "Tabuk",
+      "region": "Tabuk",
+      "month": 3,
+      "dateText": "Spring 2027 (TBC)",
+      "category": "Nature",
+      "image": "images/tabuk.jpg"
+    },
+    {
+      "name": "Red Sea island winter season",
+      "location": "The Red Sea",
+      "region": "Red Sea",
+      "month": 11,
+      "dateText": "Nov 2026 – Apr 2027",
+      "category": "Nature",
+      "image": "images/redsea.jpg"
+    },
+    {
+      "name": "Aseer summer season",
+      "location": "Abha",
+      "region": "Aseer",
+      "month": 7,
+      "dateText": "Jul – Aug 2027 (TBC)",
+      "category": "Entertainment",
+      "image": "images/aseer-summer.jpg"
+    },
+    {
+      "name": "Saudi food & coffee festival",
+      "location": "Riyadh",
+      "region": "Riyadh",
+      "month": 11,
+      "dateText": "Late 2026 (TBC)",
+      "category": "Food",
+      "image": "images/coffee.jpg"
+    },
+    {
+      "name": "Saudi National Day",
+      "location": "Nationwide",
+      "region": "Other",
+      "month": 9,
+      "dateText": "23 Sep",
+      "category": "Culture",
+      "image": "images/flag.jpg"
+    }
+  ],
+  "moods": [
+    {
+      "id": "relax",
+      "emoji": "😌",
+      "label": "I want to relax",
+      "destination": "amaala",
+      "why": [
+        "Wellness",
+        "Luxury",
+        "Sea",
+        "Nature"
+      ],
+      "aiImage": "images/amaala.jpg",
+      "aiTitle": "Calm Coastal Retreat"
+    },
+    {
+      "id": "adventure",
+      "emoji": "🔥",
+      "label": "I want adventure",
+      "destination": "alula",
+      "why": [
+        "Canyons",
+        "Hiking",
+        "Zipline",
+        "Stargazing"
+      ],
+      "aiImage": "images/sharaan.jpg",
+      "aiTitle": "AlUla Adventure"
+    },
+    {
+      "id": "romantic",
+      "emoji": "❤️",
+      "label": "Romantic getaway",
+      "destination": "redsea",
+      "why": [
+        "Private islands",
+        "Sunsets",
+        "Yacht",
+        "Fine dining"
+      ],
+      "aiImage": "images/nujuma.jpg",
+      "aiTitle": "Luxury Red Sea Escape"
+    },
+    {
+      "id": "insta",
+      "emoji": "📸",
+      "label": "Instagrammable places",
+      "destination": "alula",
+      "why": [
+        "Maraya",
+        "Elephant Rock",
+        "Old Town",
+        "Golden light"
+      ],
+      "aiImage": "images/maraya.jpg",
+      "aiTitle": "Cinematic AlUla"
+    },
+    {
+      "id": "culture",
+      "emoji": "🏛️",
+      "label": "I want culture",
+      "destination": "riyadh",
+      "why": [
+        "Diriyah",
+        "Museums",
+        "Souqs",
+        "Saudi cuisine"
+      ],
+      "aiImage": "images/diriyah.jpg",
+      "aiTitle": "Heritage & Modern Riyadh"
+    },
+    {
+      "id": "sea",
+      "emoji": "🌊",
+      "label": "I want the sea",
+      "destination": "redsea",
+      "why": [
+        "Coral reefs",
+        "Diving",
+        "Islands",
+        "Beaches"
+      ],
+      "aiImage": "images/redsea.jpg",
+      "aiTitle": "Red Sea Blue"
+    },
+    {
+      "id": "nature",
+      "emoji": "🌿",
+      "label": "I want nature",
+      "destination": "aseer",
+      "why": [
+        "Green mountains",
+        "Cool weather",
+        "Hiking",
+        "Villages"
+      ],
+      "aiImage": "images/aseer-peaks.jpg",
+      "aiTitle": "Aseer Mountain Morning"
+    },
+    {
+      "id": "luxury",
+      "emoji": "✨",
+      "label": "I want luxury",
+      "destination": "redsea",
+      "why": [
+        "Island resorts",
+        "Private villas",
+        "Spa",
+        "Yachting"
+      ],
+      "aiImage": "images/resort.jpg",
+      "aiTitle": "Luxury Red Sea Escape"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Sunset at Elephant Rock",
+      "category": "Desert",
+      "image": "images/elephant-rock.jpg"
+    },
+    {
+      "title": "Red Sea Island Escape",
+      "category": "Sea",
+      "image": "images/island.jpg"
+    },
+    {
+      "title": "Aseer Mountain Morning",
+      "category": "Mountains",
+      "image": "images/aseer.jpg"
+    },
+    {
+      "title": "Old Town AlUla",
+      "category": "Heritage",
+      "image": "images/alula-oldtown.jpg"
+    },
+    {
+      "title": "Tombs of Hegra",
+      "category": "Heritage",
+      "image": "images/hegra.jpg"
+    },
+    {
+      "title": "Maraya Reflections",
+      "category": "Architecture",
+      "image": "images/maraya.jpg"
+    },
+    {
+      "title": "Private Yacht Day",
+      "category": "Luxury",
+      "image": "images/yacht.jpg"
+    },
+    {
+      "title": "Saudi Coffee & Dates",
+      "category": "Food",
+      "image": "images/coffee.jpg"
+    },
+    {
+      "title": "Canyon Hiking",
+      "category": "Adventure",
+      "image": "images/hegra-landscape.jpg"
+    },
+    {
+      "title": "Rijal Almaa Village",
+      "category": "Architecture",
+      "image": "images/rijal-almaa.jpg"
+    },
+    {
+      "title": "Golden Dunes",
+      "category": "Desert",
+      "image": "images/desert.jpg"
+    },
+    {
+      "title": "Coral Reef Dive",
+      "category": "Adventure",
+      "image": "images/diving.jpg"
+    },
+    {
+      "title": "Al-Balad Coral Houses",
+      "category": "Heritage",
+      "image": "images/albalad.jpg"
+    },
+    {
+      "title": "Island Resort Villas",
+      "category": "Luxury",
+      "image": "images/resort.jpg"
+    },
+    {
+      "title": "Misty Peaks",
+      "category": "Mountains",
+      "image": "images/mountains.jpg"
+    },
+    {
+      "title": "Turquoise Shores",
+      "category": "Sea",
+      "image": "images/redsea.jpg"
+    }
+  ]
+}

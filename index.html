@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saudi AI Experience — Discover Saudi Arabia</title>
+  <meta name="description" content="A premium travel platform to discover Saudi Arabia your way." />
+
+  <!-- Fonts: Playfair Display + Inter (English), Tajawal (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== 1. NAVIGATION ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span>Saudi <b>AI</b> Experience</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#explore" data-i18n="nav.explore">Explore</a>
+        <a href="#planner" data-i18n="nav.planner">Plan Your Journey</a>
+        <a href="#destinations" data-i18n="nav.destinations">Destinations</a>
+        <a href="#events" data-i18n="nav.events">Events</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="ar">العربية</button>
+          <span>|</span>
+          <button class="lang-btn active" data-lang="en">English</button>
+        </div>
+        <a href="#planner" class="btn btn-gold btn-sm" data-i18n="nav.cta">✨ Plan Your Journey</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== 2. HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <!-- Background video (Tabuk mountains). The poster image shows while it loads -->
+      <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="images/hero.jpg">
+        <source src="videos/hero.webm" type="video/webm" />
+        <source src="videos/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker fade-up" style="--d:.1s" data-i18n="hero.kicker">Welcome to Saudi Arabia</p>
+        <h1 class="hero-title fade-up" style="--d:.25s" data-i18n="hero.title">Discover Saudi Arabia <span>with AI</span></h1>
+        <p class="hero-sub fade-up" style="--d:.4s" data-i18n="hero.sub">Your journey. Your interests. Your Saudi experience.</p>
+        <p class="hero-desc fade-up" style="--d:.55s" data-i18n="hero.desc">A travel experience designed around your personality, interests and time.</p>
+        <div class="hero-buttons fade-up" style="--d:.7s">
+          <a href="#planner" class="btn btn-gold" data-i18n="hero.btn1">✨ Plan My Journey</a>
+          <a href="#explore" class="btn btn-ghost" data-i18n="hero.btn2">Explore Saudi Arabia</a>
+        </div>
+      </div>
+
+      <a href="#planner-cta" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ========== 3. AI PLANNER CTA + COUNTERS ========== -->
+    <section class="cta-strip" id="planner-cta">
+      <div class="container cta-inner reveal">
+        <div class="stats">
+          <div class="stat"><strong class="counter" data-target="13">0</strong><span data-i18n="stats.regions">Regions</span></div>
+          <div class="stat"><strong class="counter" id="countDest" data-target="11">0</strong><span data-i18n="stats.dest">Destinations</span></div>
+          <div class="stat"><strong class="counter" id="countExp" data-target="60" data-suffix="+">0</strong><span data-i18n="stats.exp">Experiences</span></div>
+          <div class="stat"><strong class="counter" id="countEvents" data-target="15">0</strong><span data-i18n="stats.events">Events</span></div>
+        </div>
+        <div class="cta-text">
+          <h3 data-i18n="cta.title">Not sure where to start?</h3>
+          <p data-i18n="cta.text">Answer 6 quick questions and we'll build a day-by-day Saudi trip for you.</p>
+          <a href="#planner" class="btn btn-dark" data-i18n="cta.btn">Start Planning →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. EXPLORE SAUDI ========== -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="explore.eyebrow">Destinations</span>
+          <h2 data-i18n="explore.title">Explore Saudi Arabia</h2>
+          <p data-i18n="explore.desc">From ancient heritage to futuristic destinations, discover the experiences that make Saudi Arabia unique.</p>
+        </div>
+
+        <div class="chips" id="destFilters"></div>
+        <div class="dest-grid" id="destGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== 5. ALULA ========== -->
+    <section class="section alula" id="alula">
+      <div class="container">
+        <div class="split reveal">
+          <div class="split-text">
+            <span class="eyebrow">AlUla • العلا</span>
+            <h2>Experience AlUla</h2>
+            <p>A 200,000-year story written in sandstone. Walk among Nabataean tombs, watch the sun set behind Elephant Rock and sleep under some of the clearest skies in Arabia.</p>
+            <div class="chips" id="alulaFilters"></div>
+            <a href="#alulaPlaces" class="btn btn-dark" id="exploreAlulaBtn">Explore AlUla</a>
+          </div>
+          <div class="split-media">
+            <img src="images/alula.jpg" alt="AlUla canyon landscape" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="place-grid" id="alulaPlaces"></div>
+
+        <div class="happening reveal">
+          <h3>What's happening in AlUla?</h3>
+          <div class="mini-events" id="alulaEvents"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. THE RED SEA ========== -->
+    <section class="section redsea" id="redsea">
+      <div class="container">
+        <div class="section-head light reveal">
+          <span class="eyebrow">The Red Sea • البحر الأحمر</span>
+          <h2>The Red Sea</h2>
+          <p>Where luxury meets nature.</p>
+        </div>
+
+        <div class="h-scroll" id="redseaPlaces"></div>
+
+        <h3 class="sub-title reveal">Red Sea Experiences</h3>
+        <div class="exp-grid" id="redseaExperiences"></div>
+
+        <p class="data-note">ℹ️ Resorts and experiences open in phases. Check <a href="https://www.redseaglobal.com" target="_blank" rel="noopener">official sources</a> for current availability.</p>
+      </div>
+    </section>
+
+    <!-- ========== 7. AMAALA ========== -->
+    <section class="section amaala" id="amaala">
+      <div class="container">
+        <div class="split reverse reveal">
+          <div class="split-text">
+            <span class="eyebrow">AMAALA • أمالا</span>
+            <h2>AMAALA</h2>
+            <p>A quiet, ultra-luxury coastline dedicated to wellness, the arts and the marine world.</p>
+            <div class="pillars" id="amaalaPillars"></div>
+          </div>
+          <div class="split-media tall">
+            <img src="images/amaala.jpg" alt="AMAALA coastline" loading="lazy" />
+            <div class="media-caption" id="tripleBay"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. AI TRIP PLANNER (main feature) ========== -->
+    <section class="section planner" id="planner">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="planner.eyebrow">Trip Planner</span>
+          <h2 data-i18n="planner.title">Plan Your Saudi Journey</h2>
+          <p data-i18n="planner.desc">Tell us what you love. We'll create an experience around you.</p>
+        </div>
+
+        <form class="planner-card reveal" id="plannerForm">
+          <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+          <!-- Q1 -->
+          <div class="q">
+            <h4><span>1</span> What kind of experience are you looking for? <small>(choose one or more)</small></h4>
+            <div class="options multi" data-name="interests">
+              <button type="button" data-value="Adventure">🏜️ Adventure</button>
+              <button type="button" data-value="Beach">🌊 Beach</button>
+              <button type="button" data-value="Culture">🏛️ Culture</button>
+              <button type="button" data-value="Nature">🌿 Nature</button>
+              <button type="button" data-value="Luxury">✨ Luxury</button>
+              <button type="button" data-value="Art">🎨 Art</button>
+              <button type="button" data-value="Food">🍽️ Food</button>
+              <button type="button" data-value="Wellness">🧘 Wellness</button>
+              <button type="button" data-value="Camping">🏕️ Camping</button>
+              <button type="button" data-value="Photography">📸 Photography</button>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="q">
+            <h4><span>2</span> How many days do you have?</h4>
+            <div class="options single" data-name="days">
+              <button type="button" data-value="1">1 Day</button>
+              <button type="button" data-value="2">2 Days</button>
+              <button type="button" data-value="3">3 Days</button>
+              <button type="button" data-value="4">4 Days</button>
+              <button type="button" data-value="5">5+ Days</button>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="q">
+            <h4><span>3</span> What's your budget?</h4>
+            <div class="options single" data-name="budget">
+              <button type="button" data-value="budget">💰 Budget</button>
+              <button type="button" data-value="medium">💳 Medium</button>
+              <button type="button" data-value="luxury">💎 Luxury</button>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="q">
+            <h4><span>4</span> Who are you traveling with?</h4>
+            <div class="options single" data-name="companions">
+              <button type="button" data-value="solo">🧍 Solo</button>
+              <button type="button" data-value="couple">💑 Couple</button>
+              <button type="button" data-value="friends">👯 Friends</button>
+              <button type="button" data-value="family">👨‍👩‍👧 Family</button>
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="q">
+            <h4><span>5</span> When are you traveling?</h4>
+            <div class="date-row">
+              <input type="date" id="travelDate" />
+              <span class="or">or</span>
+              <div class="options single" data-name="season">
+                <button type="button" data-value="winter">❄️ Winter</button>
+                <button type="button" data-value="spring">🌸 Spring</button>
+                <button type="button" data-value="summer">☀️ Summer</button>
+                <button type="button" data-value="autumn">🍂 Autumn</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="q">
+            <h4><span>6</span> What type of weather do you prefer?</h4>
+            <div class="options single" data-name="weather">
+              <button type="button" data-value="cool">🌬️ Cool</button>
+              <button type="button" data-value="warm">🌞 Warm</button>
+              <button type="button" data-value="any">🤷 Doesn't matter</button>
+            </div>
+          </div>
+
+          <p class="form-error" id="formError"></p>
+          <button type="submit" class="btn btn-gold btn-lg" id="generateBtn">✨ Generate My Saudi Experience</button>
+        </form>
+
+        <!-- Loading -->
+        <div class="ai-loading" id="aiLoading" hidden>
+          <div class="orb"></div>
+          <p>Creating your personalized journey<span class="dots"></span></p>
+        </div>
+
+        <!-- Result (filled by JavaScript) -->
+        <div class="result" id="plannerResult" hidden></div>
+      </div>
+    </section>
+
+    <!-- ========== 9. TRAVEL MOOD ========== -->
+    <section class="section mood" id="mood">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Mood Match</span>
+          <h2>What's Your Travel Mood?</h2>
+          <p>Pick a feeling and we'll match you with the right place.</p>
+        </div>
+        <div class="mood-grid" id="moodGrid"></div>
+        <div class="mood-result" id="moodResult" hidden></div>
+      </div>
+    </section>
+
+    <!-- ========== 10. EVENTS ========== -->
+    <section class="section events" id="events">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Events</span>
+          <h2>What's Happening in Saudi Arabia?</h2>
+          <p>Music, sports, arts and culture across the Kingdom.</p>
+        </div>
+
+        <div class="event-filters">
+          <div class="chips" id="eventRegionFilters"></div>
+          <select id="eventMonth" aria-label="Filter by month">
+            <option value="all">All months</option>
+          </select>
+        </div>
+
+        <div class="event-grid" id="eventGrid"></div>
+        <p class="data-note" id="eventsNote"></p>
+      </div>
+    </section>
+
+    <!-- ========== 11. INTERACTIVE MAP ========== -->
+    <section class="section map-section" id="destinations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Map</span>
+          <h2>Explore Saudi on the Map</h2>
+          <p>Tap a destination to see what it's known for.</p>
+        </div>
+        <div class="map-wrap reveal">
+          <svg id="saudiMap" viewBox="0 0 740 510" role="img" aria-label="Map of Saudi Arabia"></svg>
+          <aside class="map-info" id="mapInfo">
+            <p class="muted">👈 Select a pin on the map</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 12. GALLERY ========== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Gallery</span>
+          <h2>Saudi Experiences Gallery</h2>
+        </div>
+        <div class="chips" id="galleryFilters"></div>
+        <div class="masonry" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about" id="about">
+      <div class="container about-inner reveal">
+        <span class="eyebrow">Discover Saudi. Your way.</span>
+        <h2>About the Experience</h2>
+        <p>Saudi Arabia is full of places, stories, landscapes and experiences waiting to be explored.</p>
+        <p>We created this platform to make discovering Saudi Arabia more personal, visual and interactive — helping travelers find destinations and experiences that match their interests, time and travel style.</p>
+        <p class="about-statement"><strong>Two students. One idea.</strong><br>Turning our passion for Saudi Arabia and technology into an interactive travel experience.</p>
+        <div class="creators">
+          <div class="creator">
+            <span>Haya Albalawi</span>
+            <a class="linkedin-btn" href="https://www.linkedin.com/in/hayaabdullah1/" target="_blank" rel="noopener" aria-label="Haya Albalawi on LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+          </div>
+          <div class="creator">
+            <span>Rawabi Alatawi</span>
+            <a class="linkedin-btn" href="https://www.linkedin.com/in/rawabi-alatawi-0a482b21b/" target="_blank" rel="noopener" aria-label="Rawabi Alatawi on LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+          </div>
+        </div>
+        <p class="creators-role">Master's Students in Artificial Intelligence</p>
+        <p class="creators-note">Saudi AI Experience was created as a Web Development project, combining our interest in technology with our passion for exploring Saudi Arabia and creating meaningful digital experiences.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 13. AI CHAT ASSISTANT ========== -->
+  <button class="chat-fab" id="chatFab" aria-label="Open Saudi AI Guide">💬</button>
+  <div class="chat" id="chat" hidden>
+    <div class="chat-head">
+      <div>
+        <strong>Saudi AI Guide</strong>
+        <small>● Online</small>
+      </div>
+      <button id="chatClose" aria-label="Close">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-suggest" id="chatSuggest">
+      <button>I have 3 days and I love nature.</button>
+      <button>I want a luxury weekend near the Red Sea.</button>
+      <button>I want something adventurous.</button>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input type="text" id="chatText" placeholder="Ask me anything about Saudi…" autocomplete="off" />
+      <button type="submit">➤</button>
+    </form>
+  </div>
+
+  <!-- ========== 14. FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="logo-mark">✦</span><span>Saudi <b>AI</b> Experience</span></a>
+        <p class="muted">Discover more. Experience more.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <a href="#explore">Explore</a>
+        <a href="#planner">Plan Your Journey</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#events">Events</a>
+        <a href="#about">About</a>
+      </div>
+      <div></div>
+    </div>
+    <p class="copyright">Copyright © 2026 Saudi AI Experience</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
